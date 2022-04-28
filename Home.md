@@ -20,7 +20,7 @@ The simplest way to get up and running involves two stages:-
 To install the OTA firmware we need to download bootloader from the latest release:-
 * bootloader.bin from here:- https://github.com/maccoylton/esp-homekit-sonoff-mini/releases
 
-You need a physical connection to the device, which can be done either by soldering or by making a flashing jig and you need a USB to UART device soemtihg using the CP210x chip sudl suffice. 
+You need a physical connection to the device, which can be done either by soldering or by making a flashing jig and you need a USB to UART devicem which you can get find on places like eBay, Amxon or Aliexpres, one using the CP210x chip should suffice. 
 
 You then need to erase and flash this file to your device as follows, I assume here you have esptool.py installed and know how to put you device into flash mode:- 
 
